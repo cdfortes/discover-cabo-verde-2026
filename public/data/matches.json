@@ -1,0 +1,38 @@
+[
+  {
+    "id": "esp-cpv",
+    "opponent": "Spain",
+    "home": "Spain",
+    "away": "Cape Verde",
+    "kickoff_utc": "2026-06-15T16:00:00Z",
+    "venue_tz": "America/New_York",
+    "stadium": "Mercedes-Benz Stadium",
+    "city": "Atlanta, USA",
+    "group": "H",
+    "kickoff_confirmed": true
+  },
+  {
+    "id": "uru-cpv",
+    "opponent": "Uruguay",
+    "home": "Uruguay",
+    "away": "Cape Verde",
+    "kickoff_utc": "2026-06-21T22:00:00Z",
+    "venue_tz": "America/New_York",
+    "stadium": "Hard Rock Stadium",
+    "city": "Miami Gardens, USA",
+    "group": "H",
+    "kickoff_confirmed": true
+  },
+  {
+    "id": "cpv-ksa",
+    "opponent": "Saudi Arabia",
+    "home": "Cape Verde",
+    "away": "Saudi Arabia",
+    "kickoff_utc": "2026-06-26T00:00:00Z",
+    "venue_tz": "America/Chicago",
+    "stadium": "NRG Stadium",
+    "city": "Houston, USA",
+    "group": "H",
+    "kickoff_confirmed": false
+  }
+]

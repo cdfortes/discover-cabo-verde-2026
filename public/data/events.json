@@ -1,0 +1,98 @@
+[
+  {
+    "id": "sample-boston",
+    "title": "Cabo Verde Watch Party — Boston",
+    "city": "Boston, USA",
+    "venue": "TBD (replace with real venue)",
+    "image": "/assets/images/events/sample-boston.png",
+    "lat": 42.3601,
+    "lng": -71.0589,
+    "match_id": "esp-cpv",
+    "url": "",
+    "sample": true
+  },
+  {
+    "id": "sample-rotterdam",
+    "title": "Tubarões Azuis em Roterdão",
+    "city": "Rotterdam, Netherlands",
+    "venue": "TBD (replace with real venue)",
+    "image": "/assets/images/events/sample-rotterdam.png",
+    "lat": 51.9244,
+    "lng": 4.4777,
+    "match_id": "esp-cpv",
+    "url": "",
+    "sample": true
+  },
+  {
+    "id": "sample-lisbon",
+    "title": "Cabo Verde no Mundial — Lisboa",
+    "city": "Lisbon, Portugal",
+    "venue": "TBD (replace with real venue)",
+    "image": "/assets/images/events/sample-lisbon.png",
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "match_id": "uru-cpv",
+    "url": "",
+    "sample": true
+  },
+  {
+    "id": "sample-luxembourg",
+    "title": "Watch Party Luxembourg",
+    "city": "Luxembourg City, Luxembourg",
+    "venue": "TBD (replace with real venue)",
+    "image": "/assets/images/events/sample-luxembourg.png",
+    "lat": 49.6116,
+    "lng": 6.1319,
+    "match_id": "uru-cpv",
+    "url": "",
+    "sample": true
+  },
+  {
+    "id": "sample-paris",
+    "title": "Cap-Vert à Paris",
+    "city": "Paris, France",
+    "venue": "TBD (replace with real venue)",
+    "image": "/assets/images/events/sample-paris.png",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "match_id": "cpv-ksa",
+    "url": "",
+    "sample": true
+  },
+  {
+    "id": "sample-dakar",
+    "title": "Cabo Verde Watch Party — Dakar",
+    "city": "Dakar, Senegal",
+    "venue": "TBD (replace with real venue)",
+    "image": "/assets/images/events/sample-dakar.png",
+    "lat": 14.7167,
+    "lng": -17.4677,
+    "match_id": "cpv-ksa",
+    "url": "",
+    "sample": true
+  },
+  {
+    "id": "sample-praia",
+    "title": "Fan Zone — Praia",
+    "city": "Praia, Cabo Verde",
+    "venue": "TBD (replace with real venue)",
+    "image": "/assets/images/events/sample-praia.png",
+    "lat": 14.9177,
+    "lng": -23.5092,
+    "match_id": "esp-cpv",
+    "url": "",
+    "sample": true
+  },
+  {
+    "id": "sample-mindelo",
+    "title": "Watch Party — Mindelo",
+    "city": "Mindelo, Cabo Verde",
+    "venue": "TBD (replace with real venue)",
+    "image": "/assets/images/events/sample-mindelo.png",
+    "lat": 16.8901,
+    "lng": -24.9804,
+    "match_id": "esp-cpv",
+    "url": "",
+    "sample": true
+  }
+]

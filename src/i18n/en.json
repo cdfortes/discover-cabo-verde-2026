@@ -1,0 +1,54 @@
+{
+  "nav.discover": "Discover",
+  "nav.football": "Football",
+  "nav.matches": "Matches",
+  "nav.watch": "Watch Parties",
+
+  "hero.eyebrow": "First World Cup · 2026",
+  "hero.l1": "Cabo Verde",
+  "hero.l2": "is on the world stage.",
+  "hero.l3": "Come discover the islands.",
+  "hero.lead": "A small Atlantic nation, a first-ever World Cup, and a whole culture worth knowing. Football is the door — morabeza is what's inside.",
+  "hero.cta1": "Discover Cabo Verde",
+  "hero.cta2": "Find a watch party",
+  "hero.cap": "Ten islands. One people. Endless pride.",
+
+  "cd.label": "Countdown to the next match",
+  "cd.days": "Days",
+  "cd.hours": "Hours",
+  "cd.mins": "Min",
+  "cd.secs": "Sec",
+  "cd.foot": "All three group games are played in the USA.",
+  "cd.live": "Group stage underway",
+  "cd.done": "Group stage complete — obrigado, Tubarões Azuis!",
+
+  "facts.title": "Why this matters",
+  "facts.sub": "Cabo Verde's qualification is one of the great stories of this World Cup.",
+  "facts.f1": "First World Cup in the nation's history",
+  "facts.f2": "Inhabitants — one of the smallest nations to ever qualify",
+  "facts.f3": "Islands in the Atlantic, off West Africa",
+  "facts.f4n": "Group H",
+  "facts.f4": "With Spain, Uruguay and Saudi Arabia",
+
+  "matches.title": "The Group H fixtures",
+  "matches.sub": "Times shown in venue local time and Cabo Verde time (CVT).",
+  "matches.cvt": "Cabo Verde",
+  "matches.tbc": "Time to be confirmed",
+
+  "islands.title": "The islands in pictures",
+  "islands.sub": "Ten volcanic islands, each with its own character.",
+  "culture.title": "Culture & pride",
+  "culture.sub": "Music, food and morabeza — the soul behind the team.",
+
+  "watch.title": "Where to watch",
+  "watch.sub": "Find a watch party near you — or add your own.",
+  "watch.add": "Add your watch party",
+  "watch.all": "All matches",
+  "watch.form": "Submit your event below — we review and add it to the map manually (keeps spam out, no account needed).",
+
+  "footer.tagline": "Football, culture and morabeza from the islands.",
+  "footer.explore": "Explore",
+  "footer.about": "About",
+  "footer.disclaimer": "Not affiliated with, endorsed by, or connected to FIFA. A community project celebrating Cabo Verde.",
+  "footer.madeby": "Built with morabeza by"
+}

@@ -1,0 +1,54 @@
+{
+  "nav.discover": "Descobrir",
+  "nav.football": "Futebol",
+  "nav.matches": "Jogos",
+  "nav.watch": "Onde Ver",
+
+  "hero.eyebrow": "Primeiro Mundial · 2026",
+  "hero.l1": "Cabo Verde",
+  "hero.l2": "está no palco do mundo.",
+  "hero.l3": "Vem descobrir as ilhas.",
+  "hero.lead": "Uma pequena nação atlântica, um Mundial inédito e uma cultura inteira por conhecer. O futebol é a porta — a morabeza é o que está lá dentro.",
+  "hero.cta1": "Descobrir Cabo Verde",
+  "hero.cta2": "Encontrar onde ver",
+  "hero.cap": "Dez ilhas. Um povo. Orgulho sem fim.",
+
+  "cd.label": "Contagem para o próximo jogo",
+  "cd.days": "Dias",
+  "cd.hours": "Horas",
+  "cd.mins": "Min",
+  "cd.secs": "Seg",
+  "cd.foot": "Os três jogos da fase de grupos são nos EUA.",
+  "cd.live": "Fase de grupos a decorrer",
+  "cd.done": "Fase de grupos terminada — obrigado, Tubarões Azuis!",
+
+  "facts.title": "Porque é que isto importa",
+  "facts.sub": "A qualificação de Cabo Verde é uma das grandes histórias deste Mundial.",
+  "facts.f1": "Primeiro Mundial na história do país",
+  "facts.f2": "Habitantes — um dos países mais pequenos de sempre a qualificar-se",
+  "facts.f3": "Ilhas no Atlântico, ao largo da África Ocidental",
+  "facts.f4n": "Grupo H",
+  "facts.f4": "Com Espanha, Uruguai e Arábia Saudita",
+
+  "matches.title": "Os jogos do Grupo H",
+  "matches.sub": "Horas na hora local do estádio e na hora de Cabo Verde (CVT).",
+  "matches.cvt": "Cabo Verde",
+  "matches.tbc": "Hora por confirmar",
+
+  "islands.title": "As ilhas em imagens",
+  "islands.sub": "Dez ilhas vulcânicas, cada uma com o seu carácter.",
+  "culture.title": "Cultura & orgulho",
+  "culture.sub": "Música, comida e morabeza — a alma por trás da seleção.",
+
+  "watch.title": "Onde ver os jogos",
+  "watch.sub": "Encontra uma watch party perto de ti — ou adiciona a tua.",
+  "watch.add": "Adicionar a tua watch party",
+  "watch.all": "Todos os jogos",
+  "watch.form": "Submete o teu evento abaixo — revemos e adicionamos ao mapa manualmente (sem spam, sem conta).",
+
+  "footer.tagline": "Futebol, cultura e morabeza das ilhas.",
+  "footer.explore": "Explorar",
+  "footer.about": "Sobre",
+  "footer.disclaimer": "Sem qualquer afiliação, patrocínio ou ligação à FIFA. Projeto comunitário a celebrar Cabo Verde.",
+  "footer.madeby": "Feito com morabeza por"
+}
